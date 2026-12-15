@@ -1,0 +1,4 @@
+.PHONY: all
+
+all:
+	@powershell -NoProfile -Command "$$date = Get-Date; $$lines = (Get-Content guessinggame.sh).Count; @('# Guessing Game', '', '## Project Information', '', ('Date and time of make: ' + $$date), '', ('Lines of code in guessinggame.sh: ' + $$lines)) | Set-Content README.md"
